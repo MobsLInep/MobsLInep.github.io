@@ -14,6 +14,7 @@ const TIMELINE = [
       "Integrated 40+ platform tools (browser automation, network analysis, reverse engineering, OCR, sandboxed execution, malware and cloud analysis) into the agent's tool calling layer.",
       "Coordinated end to end pipeline integration with the RAG (ingestion, knowledge base) and LLM (fine tuning, evaluation, inference) teams.",
     ],
+    cert: "/files/swiftsafe-internship-certificate.pdf",
   },
   {
     role: "Business Analysis & Data Analytics Intern",
